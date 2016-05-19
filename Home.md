@@ -2,9 +2,10 @@ Welcome to the COMMON wiki!
 
 # req.js
 **异步加载js css文件**
-`<!DOCTYPE html>`
-`<html>`
-`<head>`
+
+     <!DOCTYPE html>
+     <html>
+     <head>
 	`<title></title>`
 	`<script type="text/javascript" src='req.js'></script>`
 	`<script type="text/javascript">`
